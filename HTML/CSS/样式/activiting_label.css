@@ -1,0 +1,10 @@
+/* 需要搭配前置脚本activiting_label.js */
+.activiting {
+    color: #00ff48;
+}
+.ended {
+    color: #bababa;
+}
+.unactiviting {
+    color: #00c3ff;
+}

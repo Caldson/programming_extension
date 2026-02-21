@@ -1,0 +1,10 @@
+#zone {
+    background-color: #008c31; /* 背景颜色 */
+    width: 1700px; /* 宽度 */
+    height: 200px; /* 高度 */
+    overflow-x: hidden; /* 水平方向滚动条 */
+    overflow-y: auto; /* 垂直方向滚动条 */
+    border-radius: 10px; /* 边框圆角 */
+    color: white; /* 文字颜色 */
+}
+/* 注：建议搭配样式文件夹中的button.css使用 */

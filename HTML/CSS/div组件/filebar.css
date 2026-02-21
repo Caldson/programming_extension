@@ -1,0 +1,27 @@
+/* 需要前置组件sidebar.css */
+.content {
+    flex: 1;
+    padding: 50px;
+}
+.folder {
+    cursor: pointer;
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #7CCD7C; /* 文件夹背景颜色 */
+    border-radius: 5px;
+}
+.folder:hover {
+    background-color: #6BCD6B; /* 文件夹悬停背景颜色 */
+}
+.folder-content {
+    margin-left: 20px;
+    padding: 10px 0;
+}
+.file {
+    padding: 5px;
+    margin: 3px 0;
+    cursor: pointer;
+}
+.file:hover {
+    background-color: #A0FFA0; /* 文件悬停背景颜色 */
+}

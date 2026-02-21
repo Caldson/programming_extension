@@ -1,0 +1,10 @@
+button {
+    background-color: #99ff00; /* 背景颜色 */
+    border-radius: 5px;
+    color: #008c31; /* 文字颜色 */
+    border-color: #ccff8a; /* 边框颜色 */
+    border-width: 0px; /* 边框宽度 */
+    border-style: solid;
+    margin: 1;
+    cursor: pointer;
+}

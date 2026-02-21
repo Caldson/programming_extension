@@ -1,0 +1,13 @@
+#sidebar {
+    position: fixed; /* 固定定位 */
+    top: 150px;
+    left: 20px;
+    background-color: #ccff8a; /* 背景颜色 */
+    border-radius: 10px; /* 边框圆角 */
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 200px; /* 宽度 */
+    height: 900px; /* 高度 */
+    color: #008c31; /* 文字颜色 */
+}
+/* 建议搭配样式文件夹中的button.css使用 */
